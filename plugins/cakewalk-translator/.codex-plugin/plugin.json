@@ -1,0 +1,42 @@
+{
+  "name": "cakewalk-translator",
+  "version": "0.1.0",
+  "description": "A local Codex plugin and glossary helper for translating Cakewalk/Sonar DAW interface terms into Korean.",
+  "author": {
+    "name": "Local",
+    "email": "local@example.com",
+    "url": "https://www.cakewalk.com/"
+  },
+  "homepage": "https://www.cakewalk.com/",
+  "repository": "https://www.cakewalk.com/",
+  "license": "MIT",
+  "keywords": [
+    "cakewalk",
+    "sonar",
+    "translation",
+    "korean",
+    "daw",
+    "localization"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Cakewalk Korean Translator",
+    "shortDescription": "Translate Cakewalk/Sonar UI terms into Korean.",
+    "longDescription": "Provides Korean terminology guidance for Cakewalk/Sonar DAW menus, dialogs, track controls, MIDI editing, mixing, and plugin-related text. Includes a small local glossary helper script.",
+    "developerName": "Local",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://www.cakewalk.com/",
+    "privacyPolicyURL": "https://www.cakewalk.com/",
+    "termsOfServiceURL": "https://www.cakewalk.com/",
+    "defaultPrompt": [
+      "Translate this Cakewalk UI text into Korean.",
+      "Make these Cakewalk/Sonar menu labels natural in Korean.",
+      "Build a Korean glossary for these Cakewalk terms."
+    ],
+    "brandColor": "#0F766E"
+  }
+}
